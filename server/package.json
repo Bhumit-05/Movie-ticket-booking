@@ -1,0 +1,34 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@clerk/express": "^1.7.73",
+    "@google/genai": "^2.10.0",
+    "@upstash/redis": "^1.38.0",
+    "axios": "^1.13.5",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "inngest": "^3.54.2",
+    "mongoose": "^9.2.1",
+    "nodemailer": "^8.0.1",
+    "socket.io": "^4.8.3",
+    "stripe": "^20.3.1",
+    "svix": "^1.86.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
